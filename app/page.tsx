@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import { Cormorant_Garamond } from "next/font/google";
+import Footer from "@/components/Footer";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -16,10 +17,10 @@ export default function Home() {
       <Header />
 
       {/* HERO SECTION */}
-      <section className="mx-auto grid min-h-[85vh] max-w-[1700px] grid-cols-1 lg:grid-cols-2">
+      <section className="mx-auto grid max-w-[1700px] grid-cols-1 lg:grid-cols-2">
 
         {/* LEFT: FLORAL IMAGE */}
-        <div className="relative min-h-[440px] overflow-hidden bg-[#D9B8B5] sm:min-h-[560px] lg:min-h-[85vh]">
+        <div className="relative min-h-[440px] overflow-hidden bg-[#D9B8B5] sm:min-h-[560px] lg:h-[800px] lg:self-start">
           <Image
             src="/images/SAY.png"
             alt="Pink floral arrangement by Lauren Say"
@@ -133,29 +134,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="bg-[#432824] px-7 py-12 text-[#F5F0E8] sm:px-12 lg:px-20">
-        <div className="mx-auto flex max-w-[1400px] flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p
-              className={`${cormorant.className} text-5xl font-semibold tracking-tight`}
-            >
-              SAY FLWRKS
-            </p>
-            <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#D9B8B5]">
-              Portland, Oregon & Beyond
-            </p>
-          </div>
-
-          <a
-            href="mailto:sayflwrks@gmail.com"
-            className="text-sm transition-colors hover:text-[#D9B8B5]"
-          >
-            sayflwrks@gmail.com ↗
-          </a>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }

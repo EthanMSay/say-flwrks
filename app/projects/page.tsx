@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { projects } from "@/data/projects";
 import { Cormorant_Garamond } from "next/font/google";
 
@@ -80,28 +81,7 @@ export default function ProjectsPage() {
           ))}
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="bg-[#432824] px-6 py-12 text-[#F5F0E8] md:px-12">
-        <div className="mx-auto flex max-w-[1400px] flex-wrap items-end justify-between gap-8">
-          <div>
-            <p className={`${cormorant.className} text-5xl font-semibold`}>
-              SAY FLWRKS
-            </p>
-
-            <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#D9B8B5]">
-              Portland, Oregon & Beyond
-            </p>
-          </div>
-
-          <a
-            href="mailto:sayflwrks@gmail.com"
-            className="text-sm transition-colors hover:text-[#D9B8B5]"
-          >
-            sayflwrks@gmail.com ↗
-          </a>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }
